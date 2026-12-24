@@ -1,25 +1,25 @@
 cask "qodercli" do
-  version "1.2.4"
+  version "1.2.5"
   desc "Qoder AI CLI tool - Terminal-based AI assistant for code development"
   homepage "https://qoder.com"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://download.qoder.com/qodercli/releases/1.2.4/qodercli-darwin-arm64.tar.gz"
-      sha256 "4543df50c6f99336c57682880dddae28f86f470b5dee02d77b031bb1719263bb"
+      url "https://download.qoder.com/qodercli/releases/1.2.5/qodercli-darwin-arm64.tar.gz"
+      sha256 "764537eda9b0a2262a672a766d50055b863bd1361d7ad342ca1a3966435b1e0d"
     else
-      url "https://download.qoder.com/qodercli/releases/1.2.4/qodercli-darwin-x64.tar.gz"
-      sha256 "c6641fa5967ea8c06a8f67ea56945e9977d3cfe935864216f83d196cf947f0a4"
+      url "https://download.qoder.com/qodercli/releases/1.2.5/qodercli-darwin-x64.tar.gz"
+      sha256 "5d54673f64fa5e343e7006e4355c2c0c09b194b3c0c72bb13ba55ed8b2c80354"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://download.qoder.com/qodercli/releases/1.2.4/qodercli-linux-arm64.tar.gz"
-      sha256 "7cdf277d4db91eacbe7c83f6d4f5f3d5a6dd63ddb114b561616df922cff80986"
+      url "https://download.qoder.com/qodercli/releases/1.2.5/qodercli-linux-arm64.tar.gz"
+      sha256 "b82439142ec015016d3b255e36037ca2414268329e37ed377ae19b745837bebd"
     else
-      url "https://download.qoder.com/qodercli/releases/1.2.4/qodercli-linux-x64.tar.gz"
-      sha256 "f8cc297a1a1f3ff15e62342939933c76eccb8d62fd8346ce6c786b20519799ed"
+      url "https://download.qoder.com/qodercli/releases/1.2.5/qodercli-linux-x64.tar.gz"
+      sha256 "9bad09992359d2f7503aec7119e6a0149f5c67ea8db08af09dee2fff7fece30e"
     end
   end
 
